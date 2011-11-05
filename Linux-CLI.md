@@ -7,9 +7,9 @@
     
 
 * upgrade
-    `sudo apt-get upgrade
-    sudo apt-get dist-upgrade
-    sudo apt-clone upgrade (Nexenta+ZFS)`
+    `sudo apt-get upgrade`
+    `sudo apt-get dist-upgrade`
+    `sudo apt-clone upgrade (Nexenta+ZFS)`
 
 * list installed
     `dpkg -l`
@@ -18,11 +18,11 @@
     `apt-cache search _xyz_`
 
 * install
-    ´`apt-get install _xyz_`
+    `apt-get install _xyz_`
 
 * remove
-    `apt-get remove _xyz_
-    apt-get autoremove`
+    `apt-get remove _xyz_`
+    `apt-get autoremove`
 
 ### RPM
 
