@@ -1,9 +1,10 @@
 ## CMD Listing
-http://ss64.com/nt/
+* http://ss64.com/nt/
 
 ## remote call with Linux
-http://sourceforge.net/projects/winexe/
-https://build.opensuse.org/package/show?package=winexe&project=home%3Aahajda%3Awinexe
+
+* http://sourceforge.net/projects/winexe/
+* https://build.opensuse.org/package/show?package=winexe&project=home%3Aahajda%3Awinexe
 
 ## wmic product get
 Lists all installed Programs with version, description etc.
