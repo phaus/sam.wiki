@@ -20,15 +20,17 @@
 
 * search
 
-    `apt-cache search _xyz_`
+    `apt-cache search xyz`
 
 * install
 
-    `apt-get install _xyz_`
+    `apt-get install xyz`
 
 * remove
 
-    `apt-get remove _xyz_`
+    `apt-get remove xyz`
+
+* remove unused
 
     `apt-get autoremove`
 
