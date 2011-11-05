@@ -9,7 +9,9 @@
 * upgrade
 
     `sudo apt-get upgrade`
+
     `sudo apt-get dist-upgrade`
+
     `sudo apt-clone upgrade (Nexenta+ZFS)`
 
 * list installed
@@ -27,6 +29,7 @@
 * remove
 
     `apt-get remove _xyz_`
+
     `apt-get autoremove`
 
 ### RPM
