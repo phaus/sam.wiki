@@ -3,70 +3,65 @@
 ### APT (Debian/Ubuntu/Nexenta/StromOS)
 
 * update
-
-    sudo apt-get update
+`sudo apt-get update`
+    
 
 * upgrade
-
-    sudo apt-get upgrade
+    `sudo apt-get upgrade
     sudo apt-get dist-upgrade
-    sudo apt-clone upgrade (Nexenta+ZFS)
+    sudo apt-clone upgrade (Nexenta+ZFS)`
 
 * list installed
-
-    dpkg -l
+    `dpkg -l`
 
 * search
-
-    apt-cache search _xyz_
+    `apt-cache search _xyz_`
 
 * install
-
-    apt-get install _xyz_
+    ´`apt-get install _xyz_`
 
 * remove
-
-    apt-get remove _xyz_
-    apt-get autoremove
+    `apt-get remove _xyz_
+    apt-get autoremove`
 
 ### RPM
 
-update
+* update
 
-upgrade
+* upgrade
 
-list installed
+* list installed
 
-search
+* search
 
-install
+* install
 
-remove
+* remove
 
 ### YUM
 
-update
+* update
 
-upgrade
+* upgrade
 
-list installed
+* list installed
 
-search
+* search
 
-install
+* install
 
-remove
+* remove
 
 ### PACMAN
 
-update
+* update
 
-upgrade
+* upgrade
 
-list installed
+* list installed
 
-search
+* search
 
-install
+* install
 
-remove
+* remove
