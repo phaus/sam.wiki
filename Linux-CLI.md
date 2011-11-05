@@ -15,7 +15,6 @@
 * install
     apt-get install _xyz_
 * remove
-    
     apt-get remove _xyz_
     apt-get autoremove
 
