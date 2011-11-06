@@ -2,6 +2,6 @@ Welcome to the sam wiki!
 
 Some Links for different Plattforms
 
-* [Mac-CLI](MacCLI)
-* [Windows-CLI](Windows CLI)
+* [wiki/Mac-CLI](MacCLI)
+* [wiki/Windows-CLI](Windows CLI)
 
