@@ -12,3 +12,6 @@ Software Version
 
 ## (Apple) Software Update
     sudo softwareupdate -i -a
+
+## Tools
+* http://sourceforge.net/p/plist/blog/
