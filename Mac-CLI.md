@@ -1,5 +1,6 @@
 ## MacOS CMD
 * http://ss64.com/osx/
+* http://www.macwrench.de/?title=Macwrench:Manpage
 
 ## List all Applications
     find /Applications/ -name "Info.plist" -exec echo {} \; -exec cat {} \;
