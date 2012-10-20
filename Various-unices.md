@@ -1,3 +1,6 @@
+* Common Unix Commands
+http://www.datadisk.co.uk/html_docs/misc/unix_commands.htm
+
 * uname
 http://de.wikipedia.org/wiki/Uname
 
