@@ -12,6 +12,12 @@ Lists all installed Programs with version, description etc.
 ## systeminfo
 Lists all System Information inkl. installed hotfixes.
 
+## msinfo32 
+Lists all Devices
+
+    msinfo32 /report msiout.txt
+
+
 ## download a File
 
 _BITSAdmin is deprecated and is not guaranteed to be available in future versions of Windows.
